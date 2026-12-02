@@ -31,3 +31,19 @@ Temperature is measured using the DS18B20 sensor. Arduino processes the readings
 - LCD temperature display
 - Multiple temperature sensors
 - Improved fan speed control
+
+## Project Gallery
+
+### Hardware Implementation
+![Arduino cooling system hardware](Images/hardware-setup.jpg)
+
+Arduino Nano-based cooling system with two fans and a DS18B20 temperature sensor.
+
+### Serial Monitor Output
+![Temperature and fan status](Images/serial-monitor-output.jpg)
+
+Real-time temperature readings and low/high fan status displayed through the Arduino Serial Monitor.
+
+## Project Demonstration
+
+Videos demonstrating the hardware setup and system operation are available in the `Videos` folder.
